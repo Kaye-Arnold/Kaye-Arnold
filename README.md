@@ -195,6 +195,12 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 <br/>
 
 <div align="center">
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaye-Arnold&bg_color=0D0D0D&color=C9D1D9&line=38BDF8&point=F5C400&area=true&area_color=38BDF8&hide_border=true&title_color=38BDF8&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
+</div>
+
+<br/>
+
+<div align="center">
   <a href="https://github.com/lowlighter/metrics">
     <img src="./metrics.base.svg" alt="Base metrics and isometric commit calendar" width="92%" />
   </a>
