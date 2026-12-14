@@ -189,25 +189,35 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 ## `> surveillance`
 
 <div align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=Kaye-Arnold&hide_border=true&background=0D0D0D&ring=38BDF8&fire=F5C400&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&stroke=1F2937" alt="GitHub streak stats" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/lowlighter/metrics">
+    <img src="./metrics.base.svg" alt="Base metrics and isometric commit calendar" width="92%" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
   <table>
     <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/lowlighter/metrics">
-          <img src="./metrics.base.svg" alt="Base metrics and isometric calendar" width="100%" />
-        </a>
-      </td>
-      <td align="center" width="33%">
+      <td align="center" width="50%">
         <a href="https://github.com/lowlighter/metrics">
           <img src="./metrics.languages.svg" alt="Languages metrics" width="100%" />
         </a>
       </td>
-      <td align="center" width="33%">
+      <td align="center" width="50%">
         <a href="https://github.com/lowlighter/metrics">
           <img src="./metrics.habits.svg" alt="Coding habits charts" width="100%" />
         </a>
       </td>
     </tr>
   </table>
+  <br/>
   <sub>Live intel via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · auto-refreshed</sub>
 </div>
 
