@@ -83,7 +83,8 @@ I build backend systems where **authorization, security, and performance** are d
 <tr>
 <td align="center" width="25%">
 
-**`[ SECURITY ]`**<br/><br/>
+<img src="./assets/icons/security.svg" width="54" alt="Security" /><br/>
+<sub><b>SECURITY</b></sub><br/><br/>
 Authorization<br/>
 RLS &amp; trust boundaries<br/>
 Security testing
@@ -91,7 +92,8 @@ Security testing
 </td>
 <td align="center" width="25%">
 
-**`[ BACKEND ]`**<br/><br/>
+<img src="./assets/icons/backend.svg" width="54" alt="Backend" /><br/>
+<sub><b>BACKEND</b></sub><br/><br/>
 APIs &amp; data flows<br/>
 PostgreSQL<br/>
 Server architecture
@@ -99,7 +101,8 @@ Server architecture
 </td>
 <td align="center" width="25%">
 
-**`[ PERFORMANCE ]`**<br/><br/>
+<img src="./assets/icons/performance.svg" width="54" alt="Performance" /><br/>
+<sub><b>PERFORMANCE</b></sub><br/><br/>
 Caching<br/>
 Memory constraints<br/>
 Low-bandwidth design
@@ -107,7 +110,8 @@ Low-bandwidth design
 </td>
 <td align="center" width="25%">
 
-**`[ ENGINEERING ]`**<br/><br/>
+<img src="./assets/icons/engineering.svg" width="54" alt="Engineering" /><br/>
+<sub><b>ENGINEERING</b></sub><br/><br/>
 Testing<br/>
 Reproducibility<br/>
 Measurement
