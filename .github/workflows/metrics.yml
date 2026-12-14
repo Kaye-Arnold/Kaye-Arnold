@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Base metrics
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Kaye-Arnold
@@ -35,7 +35,7 @@ jobs:
           plugin_isocalendar_duration: half-year
 
       - name: Languages
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Kaye-Arnold
@@ -58,7 +58,7 @@ jobs:
           plugin_languages_threshold: 0%
 
       - name: Habits
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Kaye-Arnold
