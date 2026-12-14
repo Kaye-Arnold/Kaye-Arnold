@@ -1,24 +1,57 @@
 <div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="320" alt="Pro coder animation" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0B1220&text=ARNOLD%20KAYE&fontColor=E5E7EB&fontSize=52&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20SECURE%20SYSTEMS%20%E2%80%A2%20PERFORMANCE&descAlignY=62&descSize=15&descColor=6B7280&animation=fadeIn" width="100%" alt="Arnold Kaye — software engineering, secure systems, performance" />
+````text
+████████████████████████████████████████████████████████████  ██╗  ██╗███████╗██╗     ██╗      ██████╗
+████████████████████████████████████████████████████████████  ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
+███████████████████████████████████`.        ╙██████████████  ███████║█████╗  ██║     ██║     ██║   ██║
+████████████████████████████████▀  ¿▓▓▓▓▓▓▓▓▄/ "████████████  ██╔══██║██╔══╝  ██║     ██║     ██║   ██║
+██████████████████████████████▀.  ▓▓▓▓▓▓▓▓▓▓▓▓   ▐██████████  ██║  ██║███████╗███████╗███████╗╚██████╔╝▄█╗
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓  ` ██████████  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝ ╚═╝
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓   ▄██████████
+▀██████████████████████████████▌  ▀▀▓▓▓▓▓▓▓▌╓╖. ████████████  ███╗   ██╗██╗ ██████╗███████╗  ████████╗ ██████╗
+█▄▀██████████████████████████████▄ ╩╦╙▀▀▀▀▀ ╣`,█████████████  ████╗  ██║██║██╔════╝██╔════╝  ╚══██╔══╝██╔═══██╗
+▄▀█▄╙█████████████████████▀▀▀▀█████▄▄ .... ,▄███████▀███████  ██╔██╗ ██║██║██║     █████╗       ██║   ██║   ██║
+██▄▀█▄╙█████████████████▀  ╪╢%╦══~╓,└ ╚▒▒▒ ╙▀|,╓╓═╤H   ▀████  ██║╚██╗██║██║██║     ██╔══╝       ██║   ██║   ██║
+█▀▀▀-▀█▌▄▀█████████████   ║▒▒▒▒▒▒▒▒▒▒╢╦ ╘ -╣▒▒▒▒▒▒▒▒▒╢╕   ▀█  ██║ ╚████║██║╚██████╗███████╗     ██║   ╚██████╔╝
+██▄▀██└║▄▄▄████████████▄          ═╕╕╕╕╕═╕═══════       ▄▄▄▄  ╚═╝  ╚═══╝╚═╝ ╚═════╝╚══════╝     ╚═╝    ╚═════╝
+████▄▀█▌║███  ████████▌         ╕   ╩▒▒▒▒▒▒▒▒▒Ñ          ███
+██████▌Ö▓▌   ▀██████████`╔▒▒╣ █ ▒▒m   ╚▒╢▒▒▒╩ -╣▒ ▌ ▒▒▒ ████  ███╗   ███╗███████╗███████╗████████╗  ██╗   ██╗ ██████╗ ██╗   ██╗
+████ -"" ∞╙,▀.╙▀███████╜ ▒▒▒ ▄█ Ñ   -   S.  ═▒▒▒▒ █ ║▒▒╕└███  ████╗ ████║██╔════╝██╔════╝╚══██╔══╝  ╚██╗ ██╔╝██╔═══██╗██║   ██║
+████████▄ -«   ∞▄.▀",╓═     ╒██   ═╣▒▒ `Ñ╛        █▌ ▒▒▒ ███  ██╔████╔██║█████╗  █████╗     ██║      ╚████╔╝ ██║   ██║██║   ██║
+█████████▌ º     ╤╣▒╣╩^",▄▄███▀  ▒▒╣"     ''''''' ▀▀     `██  ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║       ╚██╔╝  ██║   ██║██║   ██║
+█████████  ▌       ▄▄████████─         ---------    L'▒▒▒ ██  ██║ ╚═╝ ██║███████╗███████╗   ██║        ██║   ╚██████╔╝╚██████╔╝
+▀▀▀▀▀▀▀▀▀▀▀▀▀-     ▀▀▀▀▀▀▀▀▀▀       '╧╧╧╧╧╧╧╧╧`     ╚ ╧╧╧- ▀  ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝        ╚═╝    ╚═════╝  ╚═════╝
+````
+
+<div align="center">
+
+# ARNOLD KAYE
+
+**`SOFTWARE ENGINEER`** · **`SECURE SYSTEMS`** · **`BACKEND`** · **`PERFORMANCE`**
+
+<sub>Building in the dark so systems hold up in the light.</sub>
+
+<br/>
 
 <a href="https://kayearnold-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=E5E7EB" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=F5C400" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/SoftDev-Kaye/">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=F5C400" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/Kaye-Arnold">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge&logo=github&logoColor=F5C400" alt="GitHub" />
 </a>
 
 </div>
 
 ---
 
-## `> about`
+## `> the_mission`
 
 <table>
 <tr>
@@ -28,22 +61,26 @@
 
 I build backend systems where **authorization, security, and performance** are design constraints — not afterthoughts.
 
-> *Can this system's behavior be understood, tested, and verified?*
+> *"Can this system's behavior be understood, tested, and verified?"*
 
 <br/>
 
 `Secure backend systems` &nbsp; `PostgreSQL / RLS` &nbsp; `Performance-aware delivery` &nbsp; `Research-minded engineering`
 
+<br/>
+
+🦇 &nbsp;**Mode:** quiet execution. measurable results. no theatrics.
+
 </td>
 <td width="38%" align="center" valign="middle">
-  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Dark coding night animation" />
+  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Night coding animation" />
 </td>
 </tr>
 </table>
 
 ---
 
-## `> focus`
+## `> utility_belt`
 
 <div align="center">
 <table>
@@ -86,14 +123,14 @@ Measurement
 
 ---
 
-## `> selected_work`
+## `> case_files`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/manifest_fellowship">
-<img src="https://img.shields.io/badge/MANIFEST%20FELLOWSHIP-111111?style=for-the-badge&logo=postgresql&logoColor=E5E7EB" alt="Manifest Fellowship" />
+<img src="https://img.shields.io/badge/CASE%2001%20MANIFEST%20FELLOWSHIP-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=F5C400" alt="Manifest Fellowship" />
 </a>
 
 **Secure full-stack operations platform**  
@@ -101,13 +138,13 @@ Multi-role campus ministry system for attendance, outreach, finance, transport, 
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `RLS` `RBAC`
 
-[View repository →](https://github.com/Kaye-Arnold/manifest_fellowship)
+[Open case file →](https://github.com/Kaye-Arnold/manifest_fellowship)
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/FlickerTV">
-<img src="https://img.shields.io/badge/FLICKERTV-111111?style=for-the-badge&logo=nextdotjs&logoColor=E5E7EB" alt="FlickerTV" />
+<img src="https://img.shields.io/badge/CASE%2002%20FLICKERTV-0D0D0D?style=for-the-badge&logo=nextdotjs&logoColor=F5C400" alt="FlickerTV" />
 </a>
 
 **Performance-oriented media PWA**  
@@ -115,7 +152,7 @@ Public-domain cinema app exploring service-worker caching, bounded media storage
 
 `PWA` `Caching` `Memory` `Media Systems` `Performance`
 
-[View repository →](https://github.com/Kaye-Arnold/FlickerTV)
+[Open case file →](https://github.com/Kaye-Arnold/FlickerTV)
 
 </td>
 </tr>
@@ -123,7 +160,7 @@ Public-domain cinema app exploring service-worker caching, bounded media storage
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/campus-trust-umu">
-<img src="https://img.shields.io/badge/CAMPUS%20TRUST-111111?style=for-the-badge&logo=flutter&logoColor=E5E7EB" alt="Campus Trust" />
+<img src="https://img.shields.io/badge/CASE%2003%20CAMPUS%20TRUST-0D0D0D?style=for-the-badge&logo=flutter&logoColor=F5C400" alt="Campus Trust" />
 </a>
 
 **Mobile + cloud security platform**  
@@ -131,7 +168,7 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 `Flutter` `Firebase` `Firestore Rules` `Auth` `Data Integrity`
 
-[View repository →](https://github.com/Kaye-Arnold/campus-trust-umu)
+[Open case file →](https://github.com/Kaye-Arnold/campus-trust-umu)
 
 </td>
 <td width="50%" valign="middle" align="center">
@@ -149,19 +186,19 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 ---
 
-## `> live_metrics`
+## `> surveillance`
 
 <div align="center">
   <a href="https://github.com/lowlighter/metrics">
     <img src="./github-metrics.svg" alt="Arnold Kaye's GitHub metrics — generated with lowlighter/metrics" width="78%" />
   </a>
   <br/>
-  <sub>Auto-refreshed with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · schedule + manual dispatch</sub>
+  <sub>Live intel via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · auto-refreshed</sub>
 </div>
 
 ---
 
-## `> stack`
+## `> tech_stack`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,dart,nextjs,react,nodejs,postgres,supabase,firebase,flutter,git,github,figma&perline=7&theme=dark" alt="TypeScript, JavaScript, Python, Dart, Next.js, React, Node.js, PostgreSQL, Supabase, Firebase, Flutter, Git, GitHub, Figma" />
@@ -169,7 +206,7 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 ---
 
-## `> principles`
+## `> rules_of_engagement`
 
 <div align="center">
 
@@ -184,7 +221,7 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 ---
 
-## `> direction`
+## `> the_long_game`
 
 <div align="center">
 
@@ -205,24 +242,28 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 ---
 
-## `> connect`
+## `> signal`
 
 <div align="center">
 
 <a href="https://kayearnold-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=E5E7EB" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=F5C400" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/SoftDev-Kaye/">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=F5C400" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/Kaye-Arnold?tab=repositories">
-  <img src="https://img.shields.io/badge/ALL%20REPOSITORIES-111111?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="All repositories" />
+  <img src="https://img.shields.io/badge/ALL%20REPOSITORIES-0D0D0D?style=for-the-badge&logo=github&logoColor=F5C400" alt="All repositories" />
 </a>
 
 <br/><br/>
 
 <sub>`build with intent` · `measure with evidence` · Kampala, Uganda</sub>
+
+<br/>
+
+🦇
 
 </div>
