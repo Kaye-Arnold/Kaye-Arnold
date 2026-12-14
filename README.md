@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="320" alt="Pro coder animation" />
-</div>
-
 ````text
 ████████████████████████████████████████████████████████████  ██╗  ██╗███████╗██╗     ██╗      ██████╗
 ████████████████████████████████████████████████████████████  ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
@@ -73,7 +69,7 @@ I build backend systems where **authorization, security, and performance** are d
 
 </td>
 <td width="38%" align="center" valign="middle">
-  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Night coding animation" />
+  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="100%" alt="Pro coder animation" />
 </td>
 </tr>
 </table>
@@ -190,7 +186,7 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 <div align="center">
   <a href="https://github.com/lowlighter/metrics">
-    <img src="./github-metrics.svg" alt="Arnold Kaye's GitHub metrics — generated with lowlighter/metrics" width="78%" />
+    <img src="./github-metrics.svg" alt="Arnold Kaye's GitHub metrics — generated with lowlighter/metrics" width="62%" />
   </a>
   <br/>
   <sub>Live intel via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · auto-refreshed</sub>
@@ -247,16 +243,20 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 <div align="center">
 
 <a href="https://kayearnold-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=F5C400" alt="Portfolio" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="72" alt="Portfolio" />
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/SoftDev-Kaye/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=F5C400" alt="LinkedIn" />
+  <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="72" alt="LinkedIn" />
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/Kaye-Arnold?tab=repositories">
-  <img src="https://img.shields.io/badge/ALL%20REPOSITORIES-0D0D0D?style=for-the-badge&logo=github&logoColor=F5C400" alt="All repositories" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="72" alt="GitHub" />
 </a>
+
+<br/>
+
+<sub><b>Portfolio</b> &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp; <b>LinkedIn</b> &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp; <b>GitHub</b></sub>
 
 <br/><br/>
 
