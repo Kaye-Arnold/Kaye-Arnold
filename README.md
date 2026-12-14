@@ -185,10 +185,25 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 ## `> surveillance`
 
 <div align="center">
-  <a href="https://github.com/lowlighter/metrics">
-    <img src="./github-metrics.svg" alt="Arnold Kaye's GitHub metrics — generated with lowlighter/metrics" width="62%" />
-  </a>
-  <br/>
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <a href="https://github.com/lowlighter/metrics">
+          <img src="./metrics.base.svg" alt="Base metrics and isometric calendar" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://github.com/lowlighter/metrics">
+          <img src="./metrics.languages.svg" alt="Languages metrics" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://github.com/lowlighter/metrics">
+          <img src="./metrics.habits.svg" alt="Coding habits charts" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
   <sub>Live intel via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · auto-refreshed</sub>
 </div>
 
