@@ -189,20 +189,20 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 ## `> surveillance`
 
 <div align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=Kaye-Arnold&hide_border=true&background=0D0D0D&ring=38BDF8&fire=F5C400&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&stroke=1F2937" alt="GitHub streak stats" />
+  <img width="56%" src="https://streak-stats.demolab.com?user=Kaye-Arnold&hide_border=true&background=0D0D0D&ring=38BDF8&fire=F5C400&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&stroke=1F2937" alt="GitHub streak stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaye-Arnold&bg_color=0D0D0D&color=C9D1D9&line=38BDF8&point=F5C400&area=true&area_color=38BDF8&hide_border=true&title_color=38BDF8&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
+  <img width="84%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaye-Arnold&bg_color=0D0D0D&color=C9D1D9&line=38BDF8&point=F5C400&area=true&area_color=38BDF8&hide_border=true&title_color=38BDF8&custom_title=Contribution%20Graph" alt="Contribution activity graph" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/lowlighter/metrics">
-    <img src="./metrics.base.svg" alt="Base metrics and isometric commit calendar" width="92%" />
+    <img src="./metrics.base.svg" alt="Base metrics and isometric commit calendar" width="80%" />
   </a>
 </div>
 
@@ -213,12 +213,12 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
     <tr>
       <td align="center" width="50%">
         <a href="https://github.com/lowlighter/metrics">
-          <img src="./metrics.languages.svg" alt="Languages metrics" width="100%" />
+          <img src="./metrics.languages.svg" alt="Languages metrics" width="96%" />
         </a>
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/lowlighter/metrics">
-          <img src="./metrics.habits.svg" alt="Coding habits charts" width="100%" />
+          <img src="./metrics.habits.svg" alt="Coding habits charts" width="96%" />
         </a>
       </td>
     </tr>
