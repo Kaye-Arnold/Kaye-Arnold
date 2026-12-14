@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0B1220&text=ARNOLD%20KAYE&fontColor=F8FAFC&fontSize=52&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20SECURE%20SYSTEMS%20%E2%80%A2%20PERFORMANCE&descAlignY=62&descSize=16&descColor=94A3B8" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0B1220&text=ARNOLD%20KAYE&fontColor=F8FAFC&fontSize=52&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20SECURE%20SYSTEMS%20%E2%80%A2%20PERFORMANCE&descAlignY=62&descSize=16&descColor=94A3B8" width="100%" alt="Arnold Kaye banner" />
 
 <br />
 
@@ -45,7 +45,7 @@ I am particularly interested in the intersection of **software engineering, secu
 ### Backend
 
 Full-stack systems
-APIs & data flows
+APIs &amp; data flows
 PostgreSQL
 Server architecture
 
@@ -98,7 +98,7 @@ Measurement
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/manifest_fellowship">
-<img src="https://img.shields.io/badge/MANIFEST%20FELLOWSHIP-0B1220?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/MANIFEST%20FELLOWSHIP-0B1220?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="Manifest Fellowship" />
 </a>
 
 ### Secure Full-Stack Operations
@@ -118,7 +118,7 @@ The system brings together operational workflows including attendance, outreach,
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/FlickerTV">
-<img src="https://img.shields.io/badge/FLICKERTV-0B1220?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/FLICKERTV-0B1220?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="FlickerTV" />
 </a>
 
 ### Performance-Oriented Media PWA
@@ -142,7 +142,7 @@ Built around a low-bandwidth mindset, with particular attention to how client-si
 <td width="50%" valign="top">
 
 <a href="https://github.com/Kaye-Arnold/campus-trust-umu">
-<img src="https://img.shields.io/badge/CAMPUS%20TRUST-0B1220?style=for-the-badge&logo=flutter&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/CAMPUS%20TRUST-0B1220?style=for-the-badge&logo=flutter&logoColor=FFFFFF" alt="Campus Trust" />
 </a>
 
 ### Mobile + Cloud Security
@@ -165,7 +165,7 @@ The application uses **Firebase Authentication and Firestore security rules**, w
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=111827&text=BUILD%20%E2%86%92%20VERIFY%20%E2%86%92%20MEASURE&fontColor=E2E8F0&fontSize=20&fontAlignY=50" width="92%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=111827&text=BUILD%20%E2%86%92%20VERIFY%20%E2%86%92%20MEASURE&fontColor=E2E8F0&fontSize=20&fontAlignY=50" width="92%" alt="Build, verify, measure" />
 
 <br /><br />
 
@@ -185,11 +185,25 @@ Document what is true.**
 
 ---
 
+## GitHub Metrics
+
+<div align="center">
+
+<a href="https://github.com/lowlighter/metrics">
+  <img src="./github-metrics.svg" alt="Arnold Kaye's GitHub metrics — generated with lowlighter/metrics" width="100%" />
+</a>
+
+<sub>Live profile metrics generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · refreshed daily via GitHub Actions.</sub>
+
+</div>
+
+---
+
 ## Technology
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,dart,nextjs,react,nodejs,postgres,supabase,firebase,flutter,git,github,figma&perline=7" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,dart,nextjs,react,nodejs,postgres,supabase,firebase,flutter,git,github,figma&perline=7" alt="Technology stack: TypeScript, JavaScript, Python, Dart, Next.js, React, Node.js, PostgreSQL, Supabase, Firebase, Flutter, Git, GitHub, Figma" />
 
 </div>
 
@@ -262,6 +276,8 @@ Alongside the projects above, my repositories include smaller work across:
 
 The pinned repositories represent the work most closely aligned with my current engineering direction.
 
+[Browse all repositories →](https://github.com/Kaye-Arnold?tab=repositories)
+
 ---
 
 <div align="center">
@@ -269,15 +285,15 @@ The pinned repositories represent the work most closely aligned with my current 
 ### Connect
 
 <a href="https://kayearnold-portfolio.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/SoftDev-Kaye/">
-<img src="https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=0A66C2" />
+<img src="https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/Kaye-Arnold">
-<img src="https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </a>
 
 <br /><br />
