@@ -260,11 +260,11 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 
 <br/><br/>
 
-<sub><b>Portfolio</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>LinkedIn</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>X</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Email</b></sub>
+<sub><b>Portfolio</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>LinkedIn</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>X</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Email</b></sub>
 
 <br/><br/>
 
-<sub>`build with intent` · `measure with evidence` · Kampala, Uganda</sub>
+<sub>build with intent&nbsp;&nbsp;·&nbsp;&nbsp;measure with evidence&nbsp;&nbsp;·&nbsp;&nbsp;Kampala, Uganda</sub>
 
 <br/>
 
