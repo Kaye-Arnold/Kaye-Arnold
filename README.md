@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=ARNOLD%20KAYE&fontColor=F5C400&fontSize=58&fontAlignY=55&animation=twinkling" width="80%" alt="Arnold Kaye" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=44&duration=2600&pause=1800&color=38BDF8&center=true&vCenter=true&repeat=true&width=620&height=72&lines=ARNOLD+KAYE" width="72%" alt="Arnold Kaye" />
 
 **`SOFTWARE ENGINEER`** · **`SECURE SYSTEMS`** · **`BACKEND`** · **`PERFORMANCE`**
 
@@ -251,11 +251,11 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/SoftDev_Kaye">
-  <img src="https://user-images.githubusercontent.com/74038190/235294011-b8074c31-9097-4a65-a594-4151b58743a8.gif" width="110" alt="X" />
+  <img src="./assets/icons/x.svg" width="110" alt="X" />
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:contact.ArnoldDev@proton.me">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/19b4ef1d-2035-4e6f-8484-8bd79d604dc9" width="110" alt="Email" />
+  <img src="./assets/icons/email.svg" width="110" alt="Email" />
 </a>
 
 <br/><br/>
