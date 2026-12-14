@@ -23,7 +23,7 @@
 
 <div align="center">
 
-# ARNOLD KAYE
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=ARNOLD%20KAYE&fontColor=F5C400&fontSize=58&fontAlignY=55&animation=twinkling" width="80%" alt="Arnold Kaye" />
 
 **`SOFTWARE ENGINEER`** · **`SECURE SYSTEMS`** · **`BACKEND`** · **`PERFORMANCE`**
 
@@ -243,20 +243,24 @@ Flutter/Firebase service-discovery app built around trust, ratings, and ownershi
 <div align="center">
 
 <a href="https://kayearnold-portfolio.netlify.app">
-  <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="72" alt="Portfolio" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="110" alt="Portfolio" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/SoftDev-Kaye/">
-  <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="72" alt="LinkedIn" />
+  <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="110" alt="LinkedIn" />
 </a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Kaye-Arnold?tab=repositories">
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="72" alt="GitHub" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/SoftDev_Kaye">
+  <img src="https://user-images.githubusercontent.com/74038190/235294011-b8074c31-9097-4a65-a594-4151b58743a8.gif" width="110" alt="X" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:contact.ArnoldDev@proton.me">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/19b4ef1d-2035-4e6f-8484-8bd79d604dc9" width="110" alt="Email" />
 </a>
 
-<br/>
+<br/><br/>
 
-<sub><b>Portfolio</b> &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp; <b>LinkedIn</b> &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp; <b>GitHub</b></sub>
+<sub><b>Portfolio</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>LinkedIn</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>X</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Email</b></sub>
 
 <br/><br/>
 
